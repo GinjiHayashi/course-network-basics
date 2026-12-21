@@ -17,6 +17,10 @@ include-after-body: _kit/theme/glossary.html
 
 Internet Protocolの略です。データをデータグラムという単位で扱い、1つずつ独立して運ぶ手順です。
 
+## TTL {#ttl}
+
+Time to Liveの略です。データグラムがネットワークの中にいてよい時間の上限で、処理のたびに減り、0になると捨てられます。
+
 ## データグラム {#datagram}
 
 IPが扱うデータの単位です。IPは、データグラムを1つずつ独立して扱います。
