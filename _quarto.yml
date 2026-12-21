@@ -24,10 +24,14 @@ website:
     contents:
       - text: "はじめに"
         href: index.qmd
+      - section: "IPとアドレス"
+        contents:
+          - lecture/01-ip/index.qmd
       - glossary.qmd
 
 # 表紙に載せる、章の説明（章の名前: 1文の説明）
-chapter-descriptions: {}
+chapter-descriptions:
+  "IPとアドレス": "データグラムを宛先まで運ぶIPの性質と、宛先を表すIPv4アドレスの書き方と範囲を学びます。"
 
 format:
   html:
