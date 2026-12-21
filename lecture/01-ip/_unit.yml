@@ -2,7 +2,7 @@
 id: 01-ip
 title: "IPによるデータグラムの配送"
 # outline → draft → figures → handson → review → done
-stage: review
+stage: done
 # 例: - { id: F1, type: svg, status: todo, section: 節の見出し }
 figures: []
 # このページで使う演習（handson/ のフォルダ名）
