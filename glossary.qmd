@@ -12,3 +12,11 @@ include-after-body: _kit/theme/glossary.html
 
 本文からは [DNS](/glossary.qmd#dns){.term} と書いてリンクする。
 -->
+
+## IP {#ip}
+
+Internet Protocolの略です。データをデータグラムという単位で扱い、1つずつ独立して運ぶ手順です。
+
+## データグラム {#datagram}
+
+IPが扱うデータの単位です。IPは、データグラムを1つずつ独立して扱います。
