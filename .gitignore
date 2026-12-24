@@ -10,3 +10,5 @@ __pycache__/
 
 # Quartoが自動で足す行
 **/*.quarto_ipynb
+/_kit/palette.json
+**/_figures/*/candidates/
