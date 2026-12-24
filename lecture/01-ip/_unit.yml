@@ -4,6 +4,9 @@ title: "IPによるデータグラムの配送"
 # outline → draft → figures → handson → review → done
 stage: done
 # 例: - { id: F1, type: svg, status: todo, section: 節の見出し }
-figures: []
+figures:
+  - { id: F1, type: svg, status: approved, section: データグラムを1つずつ運ぶIP }
+  - { id: F2, type: svg, status: approved, section: IPが保証しないこと }
+  - { id: F3, type: svg, status: approved, section: 分割(フラグメント)と組み立て }
 # このページで使う演習（handson/ のフォルダ名）
 handson: []
