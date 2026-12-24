@@ -1,0 +1,21 @@
+# 伝えたいこと：IPは、同じ相手に続けて送ったデータグラムも、1つずつ、ほかと関係なく宛先へ運ぶ
+
+direction: down
+
+src: "送信元\nコネクションは結ばない" {class: box}
+dst: "宛先\n3つとも同じ相手" {class: box}
+
+ip: "IP" {
+  class: group
+  direction: right
+  d1: "データグラム1\n単独で運ぶ" {class: layer-1}
+  d2: "データグラム2\n単独で運ぶ" {class: layer-1}
+  d3: "データグラム3\n単独で運ぶ" {class: layer-1}
+}
+
+src -> ip.d1: "1つ目" {class: flow}
+src -> ip.d2: "2つ目" {class: flow}
+src -> ip.d3: "3つ目" {class: flow}
+ip.d1 -> dst {class: flow}
+ip.d2 -> dst {class: flow}
+ip.d3 -> dst {class: flow}

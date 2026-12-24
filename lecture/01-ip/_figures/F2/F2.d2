@@ -1,0 +1,27 @@
+# 伝えたいこと：IPで送ったデータグラムは、送った順にそのまま届くとは限らず、壊れる、重複する、入れ替わる、届かないことがある
+
+direction: right
+
+sent: "送った順\n1、2、3" {class: box}
+
+broken: 壊れて届く {
+  class: group
+  r: "届いた順\n1、2（壊れている）、3" {class: box}
+}
+dup: 重複して届く {
+  class: group
+  r: "届いた順\n1、2、2、3" {class: box}
+}
+swap: 送った順序と入れ替わって届く {
+  class: group
+  r: "届いた順\n1、3、2" {class: box}
+}
+lost: 届かない {
+  class: group
+  r: "届いた順\n1、3（2が届かない）" {class: box}
+}
+
+sent -> broken.r {class: flow}
+sent -> dup.r {class: flow}
+sent -> swap.r {class: flow}
+sent -> lost.r {class: flow}

@@ -1,0 +1,17 @@
+# 伝えたいこと：1つのデータグラムを分けた断片は、同じ識別子を持ち、フラグメントオフセットで元の位置を、MFフラグで最後の断片かどうかを示す
+
+direction: down
+
+orig: "元のデータグラム\n識別子 = 42" {class: box}
+
+frags: "3つの断片（識別子はすべて42）" {
+  class: group
+  direction: right
+  f1: "断片1\n識別子 = 42\nオフセット = 0\n先頭から0オクテット\nMF = 1" {class: box; width: 200; height: 160}
+  f2: "断片2\n識別子 = 42\nオフセット = 25\n先頭から200オクテット\nMF = 1" {class: box; width: 200; height: 160}
+  f3: "断片3（最後）\n識別子 = 42\nオフセット = 50\n先頭から400オクテット\nMF = 0" {class: focus; width: 200; height: 160}
+}
+
+orig -> frags.f1: 分割 {class: flow}
+orig -> frags.f2: 分割 {class: flow}
+orig -> frags.f3: 分割 {class: flow}
